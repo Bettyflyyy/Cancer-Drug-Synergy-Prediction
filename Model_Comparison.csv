@@ -1,0 +1,4 @@
+Model,Architecture,Validation RMSE
+Model B,"(64, 32)",7.780152320861816
+Model A,"(32,)",7.913870334625244
+Model C,"(128, 64, 32)",8.310132026672363
